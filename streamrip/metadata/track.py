@@ -59,7 +59,7 @@ class TrackMetadata:
                 "performer",
                 "name",
             ),
-            str,
+            str | None,
         )
         track_id = str(resp["id"])
         bit_depth = typed(resp.get("maximum_bit_depth"), int | None)
